@@ -1,0 +1,48 @@
+{
+  "name": "@sptzx/sdk",
+  "version": "1.0.1",
+  "description": "Universal SDK for all Siputzx service APIs. Works seamlessly on Edge, Bun, and Node.js.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apisku/siputzx-sdk.git"
+  },
+  "homepage": "https://github.com/apisku/siputzx-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/apisku/siputzx-sdk/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts --watch --format esm,cjs --dts",
+    "prepare": "pnpm run build",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "sdk",
+    "sptzx",
+    "api",
+    "typescript",
+    "edge",
+    "bun",
+    "nodejs"
+  ],
+  "author": "Siputzx Team <team@sptzx.dev>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "typescript": "^5.9.3",
+    "tsup": "^8.5.0"
+  }
+}
